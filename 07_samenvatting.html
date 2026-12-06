@@ -289,7 +289,7 @@
           <tr>
             <td>text-align</td>
             <td>
-              hor. align: left | center | right
+              hor. align: left | center | right | justify
             </td>
           </tr>
           <tr>
@@ -449,6 +449,7 @@
                e.g. 10px; /* all sides */
                <br>e.g. 5px 10px; /* vertical-horizontal */
                <br>e.g. 5px 10px 15px 20px; /* top-right-bottom-left */
+               <br>e.g. 0 auto; /* centering trick */
             </td>
           </tr>
           <tr>
@@ -594,7 +595,7 @@
           <tr>
             <td>flex</td>
             <td>
-              e.g. 1 1 0, 0 0 200px...<br>
+              e.g. 1, 2, 0 0 auto, 0 0 200px, ...<br>
               <span>item width</span>
             </td>
           </tr>
@@ -616,13 +617,13 @@
           <tr>
             <td>grid-template-columns</td>
             <td>
-              e.g. 150px minmax(150px,650px) auto
+              e.g. 50px 1fr auto
             </td>
           </tr>
           <tr>
             <td>grid-template-rows</td>
             <td>
-              e.g. 50px auto
+              e.g. 50px 1fr auto
             </td>
           </tr>
           <tr class="pro">
